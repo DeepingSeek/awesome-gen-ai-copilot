@@ -400,6 +400,7 @@ Projects for knowledge retrieval, memory, and research. Personal business and vi
 - [OpenViking](https://github.com/volcengine/OpenViking) - A context database for agent memory, knowledge, and skills. <sub>Updated 2026-12-21 · ★ 43.9k · AGPL-3.0</sub>
 - [Hindsight](https://github.com/vectorize-io/hindsight) - An agent memory system for long-term memory and personalized retrieval. <sub>Updated 2026-12-19 · ★ 75.5k · MIT</sub>
 - [Claude Code Memory](https://github.com/thedotmack/claude-mem) - Saves and retrieves cross-session working context for coding agents. <sub>Updated 2026-12-21 · ★ 123.6k · Apache-2.0</sub>
+- [ReMynd MCP](https://github.com/move37-com/remynd-mcp) - MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 
 ### Codebase intelligence
 
