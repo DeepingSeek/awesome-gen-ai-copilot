@@ -133,23 +133,23 @@ MCP is covered separately. It is a protocol and ecosystem that gives agents stru
 Ranked by net GitHub star gain over the last 7 days, based on daily automated snapshots of tracked projects.
 
 <!-- BEGIN:recent-updates -->
-_2026-12-22 → 2026-12-29_
+_2026-12-23 → 2026-12-30_
 
-1. [stablyai/orca](https://github.com/stablyai/orca) <sub>+18.1k ★ · ★ 221.3k</sub>
-2. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) <sub>+8.6k ★ · ★ 175.1k</sub>
-3. [pingdotgg/t3code](https://github.com/pingdotgg/t3code) <sub>+7.9k ★ · ★ 116.0k</sub>
-4. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) <sub>+6.5k ★ · ★ 129.3k</sub>
-5. [mattpocock/skills](https://github.com/mattpocock/skills) <sub>+4.9k ★ · ★ 359.8k</sub>
-6. [affaan-m/ECC](https://github.com/affaan-m/ECC) <sub>+4.8k ★ · ★ 331.3k</sub>
-7. [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) <sub>+3.4k ★ · ★ 301.9k</sub>
-8. [obra/superpowers](https://github.com/obra/superpowers) <sub>+3.2k ★ · ★ 345.2k</sub>
-9. [anthropics/skills](https://github.com/anthropics/skills) <sub>+2.6k ★ · ★ 213.3k</sub>
-10. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) <sub>+2.6k ★ · ★ 134.8k</sub>
-11. [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) <sub>+2.4k ★ · ★ 166.1k</sub>
-12. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) <sub>+2.3k ★ · ★ 225.2k</sub>
-13. [anomalyco/opencode](https://github.com/anomalyco/opencode) <sub>+2.2k ★ · ★ 237.4k</sub>
-14. [earendil-works/pi](https://github.com/earendil-works/pi) <sub>+2.2k ★ · ★ 130.4k</sub>
-15. [tt-a1i/archify](https://github.com/tt-a1i/archify) <sub>+2.0k ★ · ★ 115.1k</sub>
+1. [stablyai/orca](https://github.com/stablyai/orca) <sub>+18.3k ★ · ★ 224.2k</sub>
+2. [pingdotgg/t3code](https://github.com/pingdotgg/t3code) <sub>+8.4k ★ · ★ 117.5k</sub>
+3. [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) <sub>+8.4k ★ · ★ 176.1k</sub>
+4. [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) <sub>+7.7k ★ · ★ 130.8k</sub>
+5. [mattpocock/skills](https://github.com/mattpocock/skills) <sub>+5.7k ★ · ★ 361.4k</sub>
+6. [affaan-m/ECC](https://github.com/affaan-m/ECC) <sub>+4.8k ★ · ★ 331.9k</sub>
+7. [cursor/plugins](https://github.com/cursor/plugins) <sub>+4.0k ★ · ★ 31.2k</sub>
+8. [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) <sub>+3.7k ★ · ★ 302.6k</sub>
+9. [obra/superpowers](https://github.com/obra/superpowers) <sub>+3.2k ★ · ★ 345.7k</sub>
+10. [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) <sub>+2.6k ★ · ★ 166.7k</sub>
+11. [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) <sub>+2.6k ★ · ★ 135.1k</sub>
+12. [anthropics/skills](https://github.com/anthropics/skills) <sub>+2.6k ★ · ★ 213.6k</sub>
+13. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) <sub>+2.4k ★ · ★ 225.7k</sub>
+14. [anomalyco/opencode](https://github.com/anomalyco/opencode) <sub>+2.3k ★ · ★ 237.8k</sub>
+15. [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) <sub>+2.2k ★ · ★ 277.7k</sub>
 <!-- END:recent-updates -->
 
 ## Contents
@@ -175,25 +175,25 @@ Executable agents for requirement clarification, code writing, testing, review, 
 
 ### Coding agent products
 
-- [Claude Code](https://github.com/anthropics/claude-code) - A terminal coding agent for code repositories, with tool calling and development workflows. <sub>Updated 2026-12-29 · ★ 160.8k</sub>
-- [Codex](https://github.com/openai/codex) - An open-source terminal coding agent with sandboxed execution. <sub>Updated 2026-12-28 · ★ 140.5k · Apache-2.0</sub>
-- [OpenCode](https://github.com/anomalyco/opencode) - An open-source, model-agnostic terminal coding agent. <sub>Updated 2026-12-29 · ★ 237.4k · MIT</sub>
-- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's open-source terminal agent for Gemini, with terminal and MCP workflows. <sub>Updated 2026-12-28 · ★ 110.4k · Apache-2.0</sub>
-- [OpenHands](https://github.com/OpenHands/OpenHands) - A software development agent platform with terminal, browser, and sandboxed execution. <sub>Updated 2026-12-29 · ★ 96.6k · MIT</sub>
+- [Claude Code](https://github.com/anthropics/claude-code) - A terminal coding agent for code repositories, with tool calling and development workflows. <sub>Updated 2026-12-30 · ★ 161.0k</sub>
+- [Codex](https://github.com/openai/codex) - An open-source terminal coding agent with sandboxed execution. <sub>Updated 2026-12-28 · ★ 140.7k · Apache-2.0</sub>
+- [OpenCode](https://github.com/anomalyco/opencode) - An open-source, model-agnostic terminal coding agent. <sub>Updated 2026-12-30 · ★ 237.8k · MIT</sub>
+- [Gemini CLI](https://github.com/google-gemini/gemini-cli) - Google's open-source terminal agent for Gemini, with terminal and MCP workflows. <sub>Updated 2026-12-30 · ★ 110.4k · Apache-2.0</sub>
+- [OpenHands](https://github.com/OpenHands/OpenHands) - A software development agent platform with terminal, browser, and sandboxed execution. <sub>Updated 2026-12-29 · ★ 96.7k · MIT</sub>
 - [Cline](https://github.com/cline/cline) - A model-agnostic agent that runs tool calls and coding tasks in VS Code. <sub>Updated 2026-12-23 · ★ 72.4k · Apache-2.0</sub>
-- [Qwen Code](https://github.com/QwenLM/qwen-code) - An open-source agent for terminal-based code development and task execution. <sub>Updated 2026-12-29 · ★ 31.7k · Apache-2.0</sub>
-- [Pi](https://github.com/earendil-works/pi) - A coding agent and extensible runtime for terminal task execution. <sub>Updated 2026-12-28 · ★ 130.4k · MIT</sub>
-- [Goose](https://github.com/aaif-goose/goose) - An extensible code and task execution agent with tool and model integration. <sub>Updated 2026-12-29 · ★ 58.3k · Apache-2.0</sub>
-- [GitHub Copilot CLI](https://github.com/github/copilot-cli) - GitHub's terminal entry point for the Copilot coding agent, bringing it to the command line. <sub>Updated 2026-12-29 · ★ 11.6k · NOASSERTION</sub>
-- [oh-my-pi](https://github.com/can1357/oh-my-pi) - A coding agent with IDE capabilities built in, for working directly inside code repositories. <sub>Updated 2026-12-29 · ★ 42.2k · MIT</sub>
+- [Qwen Code](https://github.com/QwenLM/qwen-code) - An open-source agent for terminal-based code development and task execution. <sub>Updated 2026-12-30 · ★ 31.7k · Apache-2.0</sub>
+- [Pi](https://github.com/earendil-works/pi) - A coding agent and extensible runtime for terminal task execution. <sub>Updated 2026-12-30 · ★ 130.6k · MIT</sub>
+- [Goose](https://github.com/aaif-goose/goose) - An extensible code and task execution agent with tool and model integration. <sub>Updated 2026-12-29 · ★ 58.4k · Apache-2.0</sub>
+- [GitHub Copilot CLI](https://github.com/github/copilot-cli) - GitHub's terminal entry point for the Copilot coding agent, bringing it to the command line. <sub>Updated 2026-12-30 · ★ 11.6k · NOASSERTION</sub>
+- [oh-my-pi](https://github.com/can1357/oh-my-pi) - A coding agent with IDE capabilities built in, for working directly inside code repositories. <sub>Updated 2026-12-30 · ★ 42.2k · MIT</sub>
 - [Continue](https://github.com/continuedev/continue) - An open-source coding assistant and agent platform that works with different models. <sub>Updated 2026-12-28 · ★ 36.8k · Apache-2.0</sub>
 
 ### Coding agent management
 
-- [Orca](https://github.com/stablyai/orca) - Runs and manages a fleet of parallel coding agents, with desktop, mobile, and remote runtime support. <sub>Updated 2026-12-29 · ★ 221.3k · MIT</sub>
-- [t3code](https://github.com/pingdotgg/t3code) - Controls Claude Code, Codex, and other coding agents from any computer or phone. <sub>Updated 2026-12-29 · ★ 116.0k · MIT</sub>
-- [CC Switch](https://github.com/farion1231/cc-switch) - A desktop tool for managing coding agent configurations and switching models. <sub>Updated 2026-12-29 · ★ 164.8k · MIT</sub>
-- [Claude Code Router](https://github.com/musistudio/claude-code-router) - Provides model routing and tool orchestration for Claude Code. <sub>Updated 2026-12-29 · ★ 38.7k · MIT</sub>
+- [Orca](https://github.com/stablyai/orca) - Runs and manages a fleet of parallel coding agents, with desktop, mobile, and remote runtime support. <sub>Updated 2026-12-30 · ★ 224.2k · MIT</sub>
+- [t3code](https://github.com/pingdotgg/t3code) - Controls Claude Code, Codex, and other coding agents from any computer or phone. <sub>Updated 2026-12-30 · ★ 117.5k · MIT</sub>
+- [CC Switch](https://github.com/farion1231/cc-switch) - A desktop tool for managing coding agent configurations and switching models. <sub>Updated 2026-12-30 · ★ 165.1k · MIT</sub>
+- [Claude Code Router](https://github.com/musistudio/claude-code-router) - Provides model routing and tool orchestration for Claude Code. <sub>Updated 2026-12-29 · ★ 38.8k · MIT</sub>
 
 ### Coding agent research and benchmarks
 
@@ -201,7 +201,7 @@ Executable agents for requirement clarification, code writing, testing, review, 
 
 ### Review and repository automation
 
-- [PR-Agent](https://github.com/The-PR-Agent/pr-agent) - Automatically analyzes pull requests and generates reviews, descriptions, and improvement suggestions. <sub>Updated 2026-12-28 · ★ 17.3k · MIT</sub>
+- [PR-Agent](https://github.com/The-PR-Agent/pr-agent) - Automatically analyzes pull requests and generates reviews, descriptions, and improvement suggestions. <sub>Updated 2026-12-28 · ★ 17.4k · MIT</sub>
 
 ### Agent conventions
 
@@ -215,8 +215,8 @@ Packaged capabilities that an agent can call. Each bundles task steps, tool boun
 
 ### Skills catalogs
 
-- [Anthropic Skills](https://github.com/anthropics/skills) - The official reference collection of Claude Skills, including skills for documents, spreadsheets, and presentations. <sub>Updated 2026-12-22 · ★ 213.3k</sub>
-- [Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills) - A curated directory of Claude Skills and related resources. <sub>Updated 2026-09-18 · ★ 82.4k</sub>
+- [Anthropic Skills](https://github.com/anthropics/skills) - The official reference collection of Claude Skills, including skills for documents, spreadsheets, and presentations. <sub>Updated 2026-12-22 · ★ 213.6k</sub>
+- [Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills) - A curated directory of Claude Skills and related resources. <sub>Updated 2026-09-18 · ★ 82.5k</sub>
 - [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) - A starting point for discovering skills across agent clients. <sub>Updated 2026-12-27 · ★ 38.7k · MIT</sub>
 - [Awesome Skills](https://github.com/vivy-yi/awesome-skills) - An aggregated list of cross-domain agent skills. <sub>Updated 2026-06-07 · ★ <1k · MIT</sub>
 - [Awesome OpenClaw Skills](https://github.com/VoltAgent/awesome-openclaw-skills) - A curated directory of OpenClaw Skills. <sub>Updated 2026-12-21 · ★ 54.5k · MIT</sub>
@@ -224,34 +224,34 @@ Packaged capabilities that an agent can call. Each bundles task steps, tool boun
 ### Official plugins and extensions
 
 - [Claude Code Official Plugins](https://github.com/anthropics/claude-plugins-official) - The official Claude Code plugin directory, with reusable agent capabilities. <sub>Updated 2026-12-25 · ★ 50.9k · Apache-2.0</sub>
-- [Cursor Plugins](https://github.com/cursor/plugins) - The Cursor plugin specification and a collection of official plugins. <sub>Updated 2026-12-29 · ★ 28.5k</sub>
+- [Cursor Plugins](https://github.com/cursor/plugins) - The Cursor plugin specification and a collection of official plugins. <sub>Updated 2026-12-30 · ★ 31.2k</sub>
 
 ### Skills packages and domain capabilities
 
-- [Superpowers](https://github.com/obra/superpowers) - A skills framework and engineering workflow for software development agents. <sub>Updated 2026-12-25 · ★ 345.2k · MIT</sub>
-- [Agent Skills](https://github.com/addyosmani/agent-skills) - Engineering skills and command workflows for coding agents. <sub>Updated 2026-12-23 · ★ 127.3k · MIT</sub>
+- [Superpowers](https://github.com/obra/superpowers) - A skills framework and engineering workflow for software development agents. <sub>Updated 2026-12-25 · ★ 345.7k · MIT</sub>
+- [Agent Skills](https://github.com/addyosmani/agent-skills) - Engineering skills and command workflows for coding agents. <sub>Updated 2026-12-30 · ★ 127.5k · MIT</sub>
 - [Vercel Agent Skills](https://github.com/vercel-labs/agent-skills) - A collection of agent skills for the Vercel ecosystem. <sub>Updated 2026-12-28 · ★ 36.5k</sub>
-- [NVIDIA Skills](https://github.com/NVIDIA/skills) - Skills for scenarios such as physical AI, CUDA, simulation, and RAG. <sub>Updated 2026-12-28 · ★ 4.7k · Apache-2.0</sub>
-- [.NET Agent Skills](https://github.com/dotnet/skills) - Skills for .NET, AI, RAG, agent, and MCP development. <sub>Updated 2026-12-28 · ★ 6.7k · MIT</sub>
-- [Trail of Bits Skills](https://github.com/trailofbits/skills) - Skills for security research, vulnerability discovery, auditing, and verification. <sub>Updated 2026-12-23 · ★ 9.2k · CC-BY-SA-4.0</sub>
+- [NVIDIA Skills](https://github.com/NVIDIA/skills) - Skills for scenarios such as physical AI, CUDA, simulation, and RAG. <sub>Updated 2026-12-29 · ★ 4.7k · Apache-2.0</sub>
+- [.NET Agent Skills](https://github.com/dotnet/skills) - Skills for .NET, AI, RAG, agent, and MCP development. <sub>Updated 2026-12-30 · ★ 6.7k · MIT</sub>
+- [Trail of Bits Skills](https://github.com/trailofbits/skills) - Skills for security research, vulnerability discovery, auditing, and verification. <sub>Updated 2026-12-30 · ★ 9.2k · CC-BY-SA-4.0</sub>
 - [Context Engineering Skills](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) - A collection of skills for context engineering and agent task design. <sub>Updated 2026-12-24 · ★ 18.6k · MIT</sub>
-- [Agent Skills for Marketing](https://github.com/aaron-he-zhu/aaron-marketing-skills) - Marketing skills covering SEO, GEO, advertising, email, and growth operations. <sub>Updated 2026-12-29 · ★ 3.3k · Apache-2.0</sub>
-- [Matt Pocock Skills](https://github.com/mattpocock/skills) - A collection of Claude Code skills, along with engineering practices. <sub>Updated 2026-12-28 · ★ 359.8k · MIT</sub>
-- [Andrej Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills) - A practice collection that turns engineering methods into coding agent skills. <sub>Updated 2026-04-20 · ★ 243.8k</sub>
-- [UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - A skill package for agent-driven UI design, frontend implementation, and UX review. <sub>Updated 2026-12-29 · ★ 175.1k · MIT</sub>
-- [Taste Skill](https://github.com/Leonxlnx/taste-skill) - A skill that constrains agent design judgment and output quality. <sub>Updated 2026-12-28 · ★ 134.8k · MIT</sub>
-- [Last 30 Days Skill](https://github.com/mvanhorn/last30days-skill) - An agent skill for cross-site search, research, and summarization. <sub>Updated 2026-12-29 · ★ 88.6k · MIT</sub>
-- [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - A collection of skills covering marketing, SEO, growth, and conversion workflows. <sub>Updated 2026-12-25 · ★ 69.2k · MIT</sub>
-- [Obsidian Skills](https://github.com/kepano/obsidian-skills) - Agent skills for Obsidian knowledge management and automation. <sub>Updated 2026-12-14 · ★ 60.2k · MIT</sub>
-- [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) - Agent skills for scientific search, analysis, and writing. <sub>Updated 2026-12-28 · ★ 62.1k · MIT</sub>
-- [Diagram Design](https://github.com/cathrynlavery/diagram-design) - An agent skill for generating architecture and flow diagrams. <sub>Updated 2026-12-28 · ★ 84.6k · MIT</sub>
-- [Wshobson Agents](https://github.com/wshobson/agents) - A collection of plugins, skills, and workflows across multiple coding agent harnesses. <sub>Updated 2026-12-28 · ★ 44.2k · MIT</sub>
+- [Agent Skills for Marketing](https://github.com/aaron-he-zhu/aaron-marketing-skills) - Marketing skills covering SEO, GEO, advertising, email, and growth operations. <sub>Updated 2026-12-30 · ★ 3.3k · Apache-2.0</sub>
+- [Matt Pocock Skills](https://github.com/mattpocock/skills) - A collection of Claude Code skills, along with engineering practices. <sub>Updated 2026-12-28 · ★ 361.4k · MIT</sub>
+- [Andrej Karpathy Skills](https://github.com/multica-ai/andrej-karpathy-skills) - A practice collection that turns engineering methods into coding agent skills. <sub>Updated 2026-04-20 · ★ 244.0k</sub>
+- [UI UX Pro Max Skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) - A skill package for agent-driven UI design, frontend implementation, and UX review. <sub>Updated 2026-12-29 · ★ 176.1k · MIT</sub>
+- [Taste Skill](https://github.com/Leonxlnx/taste-skill) - A skill that constrains agent design judgment and output quality. <sub>Updated 2026-12-28 · ★ 135.1k · MIT</sub>
+- [Last 30 Days Skill](https://github.com/mvanhorn/last30days-skill) - An agent skill for cross-site search, research, and summarization. <sub>Updated 2026-12-30 · ★ 88.9k · MIT</sub>
+- [Marketing Skills](https://github.com/coreyhaines31/marketingskills) - A collection of skills covering marketing, SEO, growth, and conversion workflows. <sub>Updated 2026-12-29 · ★ 69.5k · MIT</sub>
+- [Obsidian Skills](https://github.com/kepano/obsidian-skills) - Agent skills for Obsidian knowledge management and automation. <sub>Updated 2026-12-14 · ★ 60.3k · MIT</sub>
+- [Scientific Agent Skills](https://github.com/K-Dense-AI/scientific-agent-skills) - Agent skills for scientific search, analysis, and writing. <sub>Updated 2026-12-28 · ★ 62.2k · MIT</sub>
+- [Diagram Design](https://github.com/cathrynlavery/diagram-design) - An agent skill for generating architecture and flow diagrams. <sub>Updated 2026-12-30 · ★ 84.8k · MIT</sub>
+- [Wshobson Agents](https://github.com/wshobson/agents) - A collection of plugins, skills, and workflows across multiple coding agent harnesses. <sub>Updated 2026-12-28 · ★ 44.3k · MIT</sub>
 - [ai-skills](https://github.com/sanjay3290/ai-skills) - 24 cross-platform agent skills for Claude Code, Cursor, Codex, and Gemini CLI, covering databases, messaging, research, TTS, DevOps, and Google Workspace. <sub>Updated 2026-11-02 · ★ <1k · Apache-2.0</sub>
-- [Archify](https://github.com/tt-a1i/archify) - Turns ideas, plans, or codebases into interactive diagrams. An agent skill for Claude Code, Codex, and more. <sub>Updated 2026-12-29 · ★ 115.1k · Apache-2.0</sub>
+- [Archify](https://github.com/tt-a1i/archify) - Turns ideas, plans, or codebases into interactive diagrams. An agent skill for Claude Code, Codex, and more. <sub>Updated 2026-12-30 · ★ 115.6k · Apache-2.0</sub>
 - [baoyu-skills](https://github.com/JimLiu/baoyu-skills) - 20+ agent skills by Baoyu for content work, including cover images, article illustrations, and WeChat publishing. <sub>Updated 2026-11-20 · ★ 28.8k · MIT</sub>
 - [md2wechat-skill](https://github.com/geekjourneyx/md2wechat-skill) - A CLI and skill for WeChat Official Account publishing, with Markdown formatting, AI illustrations, previews, and draft creation. <sub>Updated 2026-12-25 · ★ 3.9k · NOASSERTION</sub>
 - [guizang-social-card-skill](https://github.com/op7418/guizang-social-card-skill) - A skill for Claude Code and Codex that generates Xiaohongshu carousels and WeChat cover images, with 28 layouts and 10 themes. <sub>Updated 2026-10-30 · ★ 8.7k · AGPL-3.0</sub>
-- [Stitch Skills](https://github.com/google-labs-code/stitch-skills) - Agent Skills for the Stitch MCP server, following the open Agent Skills standard for UI and frontend work. <sub>Updated 2026-12-22 · ★ 19.1k · Apache-2.0</sub>
+- [Stitch Skills](https://github.com/google-labs-code/stitch-skills) - Agent Skills for the Stitch MCP server, following the open Agent Skills standard for UI and frontend work. <sub>Updated 2026-12-22 · ★ 19.2k · Apache-2.0</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
 
@@ -261,27 +261,27 @@ Agent products that take a goal, plan, and carry out tasks on their own, plus co
 
 ### Agents
 
-- [OpenClaw](https://github.com/openclaw/openclaw) - A self-hosted personal assistant runtime with channels, Skills, memory, and tool orchestration. <sub>Updated 2026-12-29 · ★ 397.0k · MIT</sub>
-- [Hermes Agent](https://github.com/NousResearch/hermes-agent) - A personal agent with memory, tools, browser control, and long-running tasks. <sub>Updated 2026-12-29 · ★ 277.1k · NOASSERTION</sub>
-- [LibreChat](https://github.com/LibreChat-AI/LibreChat) - A chat app that supports multiple models, agents, and MCP, with self-hosted deployment. <sub>Updated 2026-12-29 · ★ 48.7k · MIT</sub>
-- [nanobot](https://github.com/HKUDS/nanobot) - A lightweight personal AI agent that runs locally. <sub>Updated 2026-12-29 · ★ 51.1k · MIT</sub>
+- [OpenClaw](https://github.com/openclaw/openclaw) - A self-hosted personal assistant runtime with channels, Skills, memory, and tool orchestration. <sub>Updated 2026-12-30 · ★ 397.1k · MIT</sub>
+- [Hermes Agent](https://github.com/NousResearch/hermes-agent) - A personal agent with memory, tools, browser control, and long-running tasks. <sub>Updated 2026-12-30 · ★ 277.7k · NOASSERTION</sub>
+- [LibreChat](https://github.com/LibreChat-AI/LibreChat) - A chat app that supports multiple models, agents, and MCP, with self-hosted deployment. <sub>Updated 2026-12-30 · ★ 48.8k · MIT</sub>
+- [nanobot](https://github.com/HKUDS/nanobot) - A lightweight personal AI agent that runs locally. <sub>Updated 2026-12-30 · ★ 51.1k · MIT</sub>
 - [QwenPaw](https://github.com/agentscope-ai/QwenPaw) - A self-hostable personal AI assistant. <sub>Updated 2026-12-29 · ★ 38.8k · Apache-2.0</sub>
 - [AnythingLLM](https://github.com/Mintplex-Labs/anything-llm) - A local-first app for documents, RAG, agents, and workspaces. <sub>Updated 2026-12-24 · ★ 69.8k · MIT</sub>
-- [Agent Zero](https://github.com/agent0ai/agent-zero) - An extensible personal AI agent with tools, sub-agents, and local execution. <sub>Updated 2026-12-29 · ★ 20.2k · NOASSERTION</sub>
-- [Open Interpreter](https://github.com/openinterpreter/openinterpreter) - An agent that runs code, calls tools, and completes computer tasks from natural-language instructions. <sub>Updated 2026-12-28 · ★ 69.1k · Apache-2.0</sub>
-- [openfilm](https://github.com/openfilm/openfilm) - An open-source AI video agent that turns coding agents into video creators, with an editor for refining the output. <sub>Updated 2026-12-29 · ★ 11.6k · MIT</sub>
-- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - An open-source project exploring autonomous task decomposition, tool use, and agent execution. <sub>Updated 2026-12-29 · ★ 188.8k · NOASSERTION</sub>
+- [Agent Zero](https://github.com/agent0ai/agent-zero) - An extensible personal AI agent with tools, sub-agents, and local execution. <sub>Updated 2026-12-29 · ★ 20.3k · NOASSERTION</sub>
+- [Open Interpreter](https://github.com/openinterpreter/openinterpreter) - An agent that runs code, calls tools, and completes computer tasks from natural-language instructions. <sub>Updated 2026-12-28 · ★ 69.2k · Apache-2.0</sub>
+- [openfilm](https://github.com/openfilm/openfilm) - An open-source AI video agent that turns coding agents into video creators, with an editor for refining the output. <sub>Updated 2026-12-30 · ★ 12.3k · MIT</sub>
+- [AutoGPT](https://github.com/Significant-Gravitas/AutoGPT) - An open-source project exploring autonomous task decomposition, tool use, and agent execution. <sub>Updated 2026-12-30 · ★ 188.8k · NOASSERTION</sub>
 - [Khoj](https://github.com/khoj-ai/khoj) - An AI agent that combines a personal knowledge base, research, and automation. <sub>Updated 2026-12-20 · ★ 38.6k · AGPL-3.0</sub>
 
 ### Browser agents and web automation
 
-- [Browser Use](https://github.com/browser-use/browser-use) - Lets agents complete web tasks through a browser. <sub>Updated 2026-12-28 · ★ 124.6k · MIT</sub>
-- [Skyvern](https://github.com/Skyvern-AI/skyvern) - A browser automation platform built on vision models and LLMs. <sub>Updated 2026-12-29 · ★ 23.8k · AGPL-3.0</sub>
-- [agent-browser](https://github.com/vercel-labs/agent-browser) - An agent automation tool with a CLI and browser control. <sub>Updated 2026-12-29 · ★ 57.0k · Apache-2.0</sub>
+- [Browser Use](https://github.com/browser-use/browser-use) - Lets agents complete web tasks through a browser. <sub>Updated 2026-12-28 · ★ 124.7k · MIT</sub>
+- [Skyvern](https://github.com/Skyvern-AI/skyvern) - A browser automation platform built on vision models and LLMs. <sub>Updated 2026-12-30 · ★ 23.8k · AGPL-3.0</sub>
+- [agent-browser](https://github.com/vercel-labs/agent-browser) - An agent automation tool with a CLI and browser control. <sub>Updated 2026-12-29 · ★ 57.1k · Apache-2.0</sub>
 
 ### Agent project collections
 
-- [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - A collection of runnable AI agents, agent skills, RAG projects, and LLM applications. <sub>Updated 2026-12-28 · ★ 149.9k · Apache-2.0</sub>
+- [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - A collection of runnable AI agents, agent skills, RAG projects, and LLM applications. <sub>Updated 2026-12-30 · ★ 150.0k · Apache-2.0</sub>
 - [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) - A starting point for discovering AI agent projects, frameworks, and apps. <sub>Updated 2026-12-05 · ★ 31.5k · NOASSERTION</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
@@ -292,18 +292,18 @@ Projects that chain triggers, steps, tools, state, and human approvals. They foc
 
 ### Workflow automation
 
-- [n8n](https://github.com/n8n-io/n8n) - A visual workflow automation platform with AI agent nodes and connectors to external systems. <sub>Updated 2026-12-29 · ★ 215.9k · NOASSERTION</sub>
-- [Dify](https://github.com/langgenius/dify) - A development platform for visually building agents, LLM apps, and workflows. <sub>Updated 2026-12-29 · ★ 163.9k · Apache-2.0</sub>
-- [Langflow](https://github.com/langflow-ai/langflow) - A workflow platform for visually orchestrating LLM, agent, and RAG applications. <sub>Updated 2026-12-29 · ★ 157.6k · MIT</sub>
+- [n8n](https://github.com/n8n-io/n8n) - A visual workflow automation platform with AI agent nodes and connectors to external systems. <sub>Updated 2026-12-30 · ★ 216.0k · NOASSERTION</sub>
+- [Dify](https://github.com/langgenius/dify) - A development platform for visually building agents, LLM apps, and workflows. <sub>Updated 2026-12-30 · ★ 164.0k · Apache-2.0</sub>
+- [Langflow](https://github.com/langflow-ai/langflow) - A workflow platform for visually orchestrating LLM, agent, and RAG applications. <sub>Updated 2026-12-30 · ★ 157.6k · MIT</sub>
 
 ### Agent workflow suites
 
-- [DeerFlow](https://github.com/bytedance/deer-flow) - An agent workflow project for research, writing, and knowledge processing. <sub>Updated 2026-12-29 · ★ 87.3k · MIT</sub>
-- [gstack](https://github.com/garrytan/gstack) - A collection of Claude Code roles and workflows for software development. <sub>Updated 2026-12-29 · ★ 146.3k · MIT</sub>
-- [Everything Claude Code](https://github.com/affaan-m/ECC) - A collection of agents, hooks, and development workflows for Claude Code. <sub>Updated 2026-12-29 · ★ 331.3k · MIT</sub>
-- [Ruflo](https://github.com/ruvnet/ruflo) - A runtime for agent orchestration, memory management, and autonomous workflows. <sub>Updated 2026-12-29 · ★ 85.6k · MIT</sub>
+- [DeerFlow](https://github.com/bytedance/deer-flow) - An agent workflow project for research, writing, and knowledge processing. <sub>Updated 2026-12-30 · ★ 87.6k · MIT</sub>
+- [gstack](https://github.com/garrytan/gstack) - A collection of Claude Code roles and workflows for software development. <sub>Updated 2026-12-30 · ★ 146.5k · MIT</sub>
+- [Everything Claude Code](https://github.com/affaan-m/ECC) - A collection of agents, hooks, and development workflows for Claude Code. <sub>Updated 2026-12-30 · ★ 331.9k · MIT</sub>
+- [Ruflo](https://github.com/ruvnet/ruflo) - A runtime for agent orchestration, memory management, and autonomous workflows. <sub>Updated 2026-12-30 · ★ 85.7k · MIT</sub>
 - [BMAD Method](https://github.com/bmad-code-org/BMAD-METHOD) - A method of roles, phases, and delivery workflows for AI-assisted software development. <sub>Updated 2026-12-28 · ★ 57.5k · NOASSERTION</sub>
-- [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) - A multi-agent collaboration and task orchestration extension for Claude Code. <sub>Updated 2026-12-29 · ★ 41.5k · NOASSERTION</sub>
+- [Oh My ClaudeCode](https://github.com/Yeachan-Heo/oh-my-claudecode) - A multi-agent collaboration and task orchestration extension for Claude Code. <sub>Updated 2026-12-30 · ★ 41.5k · NOASSERTION</sub>
 - [ccblog](https://github.com/Mor-Li/ccblog) - A multi-agent automation pipeline for generating WeChat Official Account articles. <sub>Updated 2026-07-20 · ★ <1k · MIT</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
@@ -317,23 +317,23 @@ Lets agents access data, tools, browsers, and external systems in a structured w
 - [Model Context Protocol](https://github.com/modelcontextprotocol/modelcontextprotocol) - The entry point to the MCP specification and ecosystem. <sub>Updated 2026-12-29 · ★ 10.0k · NOASSERTION</sub>
 - [Agent2Agent (A2A)](https://github.com/a2aproject/A2A) - An open protocol for communication and interoperability between opaque agent applications. <sub>Updated 2026-12-16 · ★ 27.1k · Apache-2.0</sub>
 - [Agent Client Protocol](https://github.com/agentclientprotocol/agent-client-protocol) - A protocol for connecting code editors and agent runtimes. <sub>Updated 2026-12-28 · ★ 5.0k · Apache-2.0</sub>
-- [AG-UI](https://github.com/ag-ui-protocol/ag-ui) - Streams agent state, events, and human-in-the-loop interactions to front-end applications. <sub>Updated 2026-12-29 · ★ 24.1k · MIT</sub>
+- [AG-UI](https://github.com/ag-ui-protocol/ag-ui) - Streams agent state, events, and human-in-the-loop interactions to front-end applications. <sub>Updated 2026-12-30 · ★ 24.1k · MIT</sub>
 
 ### Servers, clients and connectors
 
-- [MCP Registry](https://github.com/modelcontextprotocol/registry) - The official MCP server registry, an authoritative place to discover MCP servers. <sub>Updated 2026-12-29 · ★ 7.6k · NOASSERTION</sub>
+- [MCP Registry](https://github.com/modelcontextprotocol/registry) - The official MCP server registry, an authoritative place to discover MCP servers. <sub>Updated 2026-12-30 · ★ 7.6k · NOASSERTION</sub>
 - [MCP Servers](https://github.com/modelcontextprotocol/servers) - Official MCP server reference implementations and examples. <sub>Updated 2026-12-26 · ★ 93.3k · NOASSERTION</sub>
-- [GitHub MCP Server](https://github.com/github/github-mcp-server) - Lets agents use GitHub data and operations through MCP. <sub>Updated 2026-12-28 · ★ 35.6k · MIT</sub>
-- [Playwright MCP](https://github.com/microsoft/playwright-mcp) - A browser-control MCP server built on Playwright. <sub>Updated 2026-12-28 · ★ 41.6k · Apache-2.0</sub>
-- [AWS MCP](https://github.com/awslabs/mcp) - A collection of MCP servers for AWS services, knowledge, and tools. <sub>Updated 2026-12-28 · ★ 10.1k · Apache-2.0</sub>
-- [Context7](https://github.com/upstash/context7) - Gives agents up-to-date library and framework documentation through MCP. <sub>Updated 2026-12-28 · ★ 67.1k · MIT</sub>
-- [Agent-Reach](https://github.com/Panniantong/Agent-Reach) - A toolkit that gives agents access to internet information. <sub>Updated 2026-12-28 · ★ 129.3k · MIT</sub>
-- [Concat](https://github.com/jub0t/Concat) - A local-first, open-source, cross-platform video editor (beta) that you can script through a JSON-RPC API and MCP. <sub>Updated 2026-12-28 · ★ 30.2k · AGPL-3.0</sub>
-- [CLI-Anything](https://github.com/HKUDS/CLI-Anything) - Makes traditional software agent-native by turning its operations into CLIs that agents can call. <sub>Updated 2026-11-20 · ★ 76.3k · Apache-2.0</sub>
+- [GitHub MCP Server](https://github.com/github/github-mcp-server) - Lets agents use GitHub data and operations through MCP. <sub>Updated 2026-12-30 · ★ 35.6k · MIT</sub>
+- [Playwright MCP](https://github.com/microsoft/playwright-mcp) - A browser-control MCP server built on Playwright. <sub>Updated 2026-12-28 · ★ 41.7k · Apache-2.0</sub>
+- [AWS MCP](https://github.com/awslabs/mcp) - A collection of MCP servers for AWS services, knowledge, and tools. <sub>Updated 2026-12-29 · ★ 10.1k · Apache-2.0</sub>
+- [Context7](https://github.com/upstash/context7) - Gives agents up-to-date library and framework documentation through MCP. <sub>Updated 2026-12-29 · ★ 67.1k · MIT</sub>
+- [Agent-Reach](https://github.com/Panniantong/Agent-Reach) - A toolkit that gives agents access to internet information. <sub>Updated 2026-12-28 · ★ 130.8k · MIT</sub>
+- [Concat](https://github.com/jub0t/Concat) - A local-first, open-source, cross-platform video editor (beta) that you can script through a JSON-RPC API and MCP. <sub>Updated 2026-12-30 · ★ 30.5k · AGPL-3.0</sub>
+- [CLI-Anything](https://github.com/HKUDS/CLI-Anything) - Makes traditional software agent-native by turning its operations into CLIs that agents can call. <sub>Updated 2026-11-20 · ★ 76.4k · Apache-2.0</sub>
 
 ### Collections and courses
 
-- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - A discovery directory of MCP servers. <sub>Updated 2026-12-23 · ★ 99.7k · MIT</sub>
+- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - A discovery directory of MCP servers. <sub>Updated 2026-12-29 · ★ 99.7k · MIT</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
 
@@ -343,23 +343,23 @@ SDKs, frameworks, and infrastructure for building agents, managing state, orches
 
 ### Agent frameworks and SDKs
 
-- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - A Python agent SDK with tools, handoffs, guardrails, and tracing. <sub>Updated 2026-12-29 · ★ 31.7k · MIT</sub>
-- [Pydantic AI](https://github.com/pydantic/pydantic-ai) - A Python framework for type-safe, structured-output, and testable agents. <sub>Updated 2026-12-29 · ★ 22.0k · MIT</sub>
-- [LangGraph](https://github.com/langchain-ai/langgraph) - A graph orchestration framework for stateful, branching, and resumable agent workflows. <sub>Updated 2026-12-29 · ★ 46.9k · MIT</sub>
-- [Google ADK](https://github.com/google/adk-python) - Google's development framework for code-first agents, evaluation, and deployment. <sub>Updated 2026-12-29 · ★ 22.9k · Apache-2.0</sub>
-- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Microsoft's framework for building, orchestrating, and deploying agents, with Python and .NET support and multi-agent workflows. <sub>Updated 2026-12-28 · ★ <1k · MIT</sub>
-- [CrewAI](https://github.com/crewAIInc/crewAI) - Organizes multi-agent collaboration through roles and tasks. <sub>Updated 2026-12-28 · ★ 62.4k · MIT</sub>
-- [LangChain](https://github.com/langchain-ai/langchain) - A development framework for composing models, tools, retrieval, and agents. <sub>Updated 2026-12-29 · ★ 151.3k · MIT</sub>
-- [smolagents](https://github.com/huggingface/smolagents) - A lightweight, code-based agent framework from Hugging Face. <sub>Updated 2026-12-24 · ★ 31.0k · Apache-2.0</sub>
-- [Agno](https://github.com/agno-agi/agno) - A lightweight agent framework with support for models, tools, knowledge, and memory. <sub>Updated 2026-12-29 · ★ 43.7k · Apache-2.0</sub>
-- [Mastra](https://github.com/mastra-ai/mastra) - A framework for TypeScript agents, workflows, memory, and observability. <sub>Updated 2026-12-29 · ★ 30.4k · NOASSERTION</sub>
+- [OpenAI Agents SDK](https://github.com/openai/openai-agents-python) - A Python agent SDK with tools, handoffs, guardrails, and tracing. <sub>Updated 2026-12-30 · ★ 31.7k · MIT</sub>
+- [Pydantic AI](https://github.com/pydantic/pydantic-ai) - A Python framework for type-safe, structured-output, and testable agents. <sub>Updated 2026-12-30 · ★ 22.0k · MIT</sub>
+- [LangGraph](https://github.com/langchain-ai/langgraph) - A graph orchestration framework for stateful, branching, and resumable agent workflows. <sub>Updated 2026-12-30 · ★ 47.0k · MIT</sub>
+- [Google ADK](https://github.com/google/adk-python) - Google's development framework for code-first agents, evaluation, and deployment. <sub>Updated 2026-12-30 · ★ 22.9k · Apache-2.0</sub>
+- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - Microsoft's framework for building, orchestrating, and deploying agents, with Python and .NET support and multi-agent workflows. <sub>Updated 2026-12-30 · ★ <1k · MIT</sub>
+- [CrewAI](https://github.com/crewAIInc/crewAI) - Organizes multi-agent collaboration through roles and tasks. <sub>Updated 2026-12-30 · ★ 62.4k · MIT</sub>
+- [LangChain](https://github.com/langchain-ai/langchain) - A development framework for composing models, tools, retrieval, and agents. <sub>Updated 2026-12-30 · ★ 151.3k · MIT</sub>
+- [smolagents](https://github.com/huggingface/smolagents) - A lightweight, code-based agent framework from Hugging Face. <sub>Updated 2026-12-29 · ★ 31.0k · Apache-2.0</sub>
+- [Agno](https://github.com/agno-agi/agno) - A lightweight agent framework with support for models, tools, knowledge, and memory. <sub>Updated 2026-12-30 · ★ 43.7k · Apache-2.0</sub>
+- [Mastra](https://github.com/mastra-ai/mastra) - A framework for TypeScript agents, workflows, memory, and observability. <sub>Updated 2026-12-30 · ★ 30.4k · NOASSERTION</sub>
 - [DSPy](https://github.com/stanfordnlp/dspy) - Optimizes prompts and language model calls programmatically. <sub>Updated 2026-12-28 · ★ 39.7k · MIT</sub>
 - [Stagehand](https://github.com/browserbase/stagehand) - A framework for building browser agents that combine natural language with Playwright. <sub>Updated 2026-12-24 · ★ 26.4k · MIT</sub>
 - [mcp-use](https://github.com/mcp-use/mcp-use) - A development library for building agents and client apps with MCP. <sub>Updated 2026-12-29 · ★ 11.1k · MIT</sub>
 - [Claude Agent SDK](https://github.com/anthropics/claude-agent-sdk-python) - Anthropic's official Python SDK for building agents on the same loop, tools, and sessions as Claude Code. <sub>Updated 2026-12-28 · ★ 8.9k · MIT</sub>
 - [Strands Agents](https://github.com/strands-agents/harness-sdk) - An open-source SDK for building production agent harnesses in Python and TypeScript, with any model and any cloud. <sub>Updated 2026-12-29 · ★ 9.6k · Apache-2.0</sub>
-- [AI SDK](https://github.com/vercel/ai) - Vercel's TypeScript AI toolkit for building AI applications and agents. <sub>Updated 2026-12-29 · ★ 28.8k · NOASSERTION</sub>
-- [AgentScope](https://github.com/agentscope-ai/agentscope) - A framework for building and running agents that you can observe, understand, and trust. <sub>Updated 2026-12-29 · ★ 38.1k · Apache-2.0</sub>
+- [AI SDK](https://github.com/vercel/ai) - Vercel's TypeScript AI toolkit for building AI applications and agents. <sub>Updated 2026-12-30 · ★ 28.8k · NOASSERTION</sub>
+- [AgentScope](https://github.com/agentscope-ai/agentscope) - A framework for building and running agents that you can observe, understand, and trust. <sub>Updated 2026-12-29 · ★ 38.2k · Apache-2.0</sub>
 
 ### Multi-agent platforms
 
@@ -368,11 +368,11 @@ SDKs, frameworks, and infrastructure for building agents, managing state, orches
 
 ### Agent infrastructure, UI and observability
 
-- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) - An agent harness that supports plugin extensions and tool calls. <sub>Updated 2026-12-26 · ★ 301.9k · MIT</sub>
-- [E2B](https://github.com/e2b-dev/e2b) - Isolated cloud environments where agents can generate code and run tasks. <sub>Updated 2026-12-28 · ★ 15.4k · Apache-2.0</sub>
-- [CopilotKit](https://github.com/CopilotKit/CopilotKit) - Tools for agent-native apps, including generative UI, shared state, and human-approval flows. <sub>Updated 2026-12-29 · ★ 39.4k · MIT</sub>
-- [Headroom](https://github.com/headroomlabs-ai/headroom) - Compresses context and tool output to reduce the overhead of long agent contexts. <sub>Updated 2026-12-28 · ★ 82.7k · Apache-2.0</sub>
-- [LiteLLM](https://github.com/BerriAI/litellm) - A gateway for unified multi-model calls, with routing, fallbacks, and cost governance. <sub>Updated 2026-12-29 · ★ 66.3k · NOASSERTION</sub>
+- [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) - An agent harness that supports plugin extensions and tool calls. <sub>Updated 2026-12-29 · ★ 302.6k · MIT</sub>
+- [E2B](https://github.com/e2b-dev/e2b) - Isolated cloud environments where agents can generate code and run tasks. <sub>Updated 2026-12-29 · ★ 15.4k · Apache-2.0</sub>
+- [CopilotKit](https://github.com/CopilotKit/CopilotKit) - Tools for agent-native apps, including generative UI, shared state, and human-approval flows. <sub>Updated 2026-12-30 · ★ 39.5k · MIT</sub>
+- [Headroom](https://github.com/headroomlabs-ai/headroom) - Compresses context and tool output to reduce the overhead of long agent contexts. <sub>Updated 2026-12-30 · ★ 82.8k · Apache-2.0</sub>
+- [LiteLLM](https://github.com/BerriAI/litellm) - A gateway for unified multi-model calls, with routing, fallbacks, and cost governance. <sub>Updated 2026-12-30 · ★ 66.4k · NOASSERTION</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
 
@@ -382,40 +382,40 @@ Projects for knowledge retrieval, memory, and research. Personal business and vi
 
 ### RAG and data layer
 
-- [LlamaIndex](https://github.com/run-llama/llama_index) - A framework for data connection, indexing, retrieval, and agent applications. <sub>Updated 2026-12-22 · ★ 53.4k · MIT</sub>
-- [Haystack](https://github.com/deepset-ai/haystack) - A modular framework for search, RAG, and agent pipelines. <sub>Updated 2026-12-28 · ★ 27.3k · Apache-2.0</sub>
+- [LlamaIndex](https://github.com/run-llama/llama_index) - A framework for data connection, indexing, retrieval, and agent applications. <sub>Updated 2026-12-30 · ★ 53.4k · MIT</sub>
+- [Haystack](https://github.com/deepset-ai/haystack) - A modular framework for search, RAG, and agent pipelines. <sub>Updated 2026-12-29 · ★ 27.3k · Apache-2.0</sub>
 - [Chroma](https://github.com/chroma-core/chroma) - An open-source vector database for AI applications. <sub>Updated 2026-12-25 · ★ 30.0k · Apache-2.0</sub>
 - [Qdrant](https://github.com/qdrant/qdrant) - A vector database with filtering and similarity search. <sub>Updated 2026-12-29 · ★ 36.2k · Apache-2.0</sub>
-- [pgvector](https://github.com/pgvector/pgvector) - Vector similarity search inside PostgreSQL. <sub>Updated 2026-12-26 · ★ 24.1k · NOASSERTION</sub>
+- [pgvector](https://github.com/pgvector/pgvector) - Vector similarity search inside PostgreSQL. <sub>Updated 2026-12-26 · ★ 24.2k · NOASSERTION</sub>
 - [GraphRAG](https://github.com/microsoft/graphrag) - Combines graph structure and community summaries with retrieval-augmented generation. <sub>Updated 2026-12-28 · ★ 37.6k · MIT</sub>
 - [Azure Search OpenAI Demo](https://github.com/Azure-Samples/azure-search-openai-demo) - A representative enterprise RAG sample that combines Azure AI Search and Azure OpenAI, and is actively maintained. <sub>Updated 2026-12-24 · ★ 7.8k · MIT</sub>
-- [Firecrawl](https://github.com/firecrawl/firecrawl) - A data platform that converts web pages into structured content for LLMs and agents. <sub>Updated 2026-12-29 · ★ 225.2k · AGPL-3.0</sub>
+- [Firecrawl](https://github.com/firecrawl/firecrawl) - A data platform that converts web pages into structured content for LLMs and agents. <sub>Updated 2026-12-30 · ★ 225.7k · AGPL-3.0</sub>
 - [Crawl4AI](https://github.com/unclecode/crawl4ai) - An open-source web scraping and crawling framework for LLMs and agents. <sub>Updated 2026-12-25 · ★ 89.6k · Apache-2.0</sub>
 
 ### Agent memory
 
-- [Mem0](https://github.com/mem0ai/mem0) - Cross-session memory, time-aware retrieval, and agent context management. <sub>Updated 2026-12-16 · ★ 71.1k · Apache-2.0</sub>
+- [Mem0](https://github.com/mem0ai/mem0) - Cross-session memory, time-aware retrieval, and agent context management. <sub>Updated 2026-12-16 · ★ 71.2k · Apache-2.0</sub>
 - [Letta](https://github.com/letta-ai/letta) - A platform for stateful agents with editable long-term memory. <sub>Updated 2026-10-18 · ★ 25.9k · Apache-2.0</sub>
-- [Cognee](https://github.com/topoteretes/cognee) - An agent data layer that combines knowledge graphs, memory, and retrieval. <sub>Updated 2026-12-28 · ★ 34.3k · Apache-2.0</sub>
-- [OpenViking](https://github.com/volcengine/OpenViking) - A context database for agent memory, knowledge, and skills. <sub>Updated 2026-12-29 · ★ 44.2k · AGPL-3.0</sub>
-- [Hindsight](https://github.com/vectorize-io/hindsight) - An agent memory system for long-term memory and personalized retrieval. <sub>Updated 2026-12-28 · ★ 77.0k · MIT</sub>
-- [Claude Code Memory](https://github.com/thedotmack/claude-mem) - Saves and retrieves cross-session working context for coding agents. <sub>Updated 2026-12-29 · ★ 124.5k · Apache-2.0</sub>
+- [Cognee](https://github.com/topoteretes/cognee) - An agent data layer that combines knowledge graphs, memory, and retrieval. <sub>Updated 2026-12-30 · ★ 34.3k · Apache-2.0</sub>
+- [OpenViking](https://github.com/volcengine/OpenViking) - A context database for agent memory, knowledge, and skills. <sub>Updated 2026-12-30 · ★ 44.3k · AGPL-3.0</sub>
+- [Hindsight](https://github.com/vectorize-io/hindsight) - An agent memory system for long-term memory and personalized retrieval. <sub>Updated 2026-12-30 · ★ 77.2k · MIT</sub>
+- [Claude Code Memory](https://github.com/thedotmack/claude-mem) - Saves and retrieves cross-session working context for coding agents. <sub>Updated 2026-12-30 · ★ 124.6k · Apache-2.0</sub>
 
 ### Codebase intelligence
 
-- [Graphify](https://github.com/Graphify-Labs/graphify) - Turns a codebase, its docs, SQL schemas, configs, and PDFs into a queryable knowledge graph, using local AST parsing. <sub>Updated 2026-12-28 · ★ 166.1k · Apache-2.0</sub>
-- [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - Local code intelligence that keeps a persistent graph of code, docs, and infrastructure, exposed through MCP. <sub>Updated 2026-12-27 · ★ 50.4k · MIT</sub>
-- [CodeGraph](https://github.com/colbymchenry/codegraph) - Models a codebase as a knowledge graph to help coding agents understand and navigate code. <sub>Updated 2026-12-29 · ★ 81.4k · MIT</sub>
-- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) - An agent tool for codebase understanding, visualization, and knowledge-graph construction. <sub>Updated 2026-12-27 · ★ 98.2k · MIT</sub>
+- [Graphify](https://github.com/Graphify-Labs/graphify) - Turns a codebase, its docs, SQL schemas, configs, and PDFs into a queryable knowledge graph, using local AST parsing. <sub>Updated 2026-12-29 · ★ 166.7k · Apache-2.0</sub>
+- [codebase-memory-mcp](https://github.com/DeusData/codebase-memory-mcp) - Local code intelligence that keeps a persistent graph of code, docs, and infrastructure, exposed through MCP. <sub>Updated 2026-12-27 · ★ 50.5k · MIT</sub>
+- [CodeGraph](https://github.com/colbymchenry/codegraph) - Models a codebase as a knowledge graph to help coding agents understand and navigate code. <sub>Updated 2026-12-30 · ★ 81.5k · MIT</sub>
+- [Understand Anything](https://github.com/Egonex-AI/Understand-Anything) - An agent tool for codebase understanding, visualization, and knowledge-graph construction. <sub>Updated 2026-12-27 · ★ 98.3k · MIT</sub>
 
 ### Research and knowledge workflows
 
-- [AutoResearch](https://github.com/karpathy/autoresearch) - A workflow in which agents automatically modify experiment code and iterate on research runs. <sub>Updated 2026-03-26 · ★ 103.2k</sub>
+- [AutoResearch](https://github.com/karpathy/autoresearch) - A workflow in which agents automatically modify experiment code and iterate on research runs. <sub>Updated 2026-03-26 · ★ 103.4k</sub>
 - [GPT Researcher](https://github.com/assafelovic/gpt-researcher) - An autonomous deep-research agent that works with many LLM providers and can research any topic. <sub>Updated 2026-12-27 · ★ 31.4k · Apache-2.0</sub>
 
 ### RAG collections
 
-- [Awesome RAG](https://github.com/brandonhimpfen/awesome-rag) - A starting point for RAG frameworks, vector databases, and retrieval tools. <sub>Updated 2026-12-29 · ★ <1k</sub>
+- [Awesome RAG](https://github.com/brandonhimpfen/awesome-rag) - A starting point for RAG frameworks, vector databases, and retrieval tools. <sub>Updated 2026-12-30 · ★ <1k</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
 
@@ -425,17 +425,17 @@ Projects for evaluation, observability, red teaming, and safety checks. They hel
 
 ### Evaluation and red teaming
 
-- [Promptfoo](https://github.com/promptfoo/promptfoo) - An evaluation tool covering tests, red teaming, and CI/CD for prompts, agents, and RAG. <sub>Updated 2026-12-28 · ★ 29.0k · MIT</sub>
-- [DeepEval](https://github.com/confident-ai/deepeval) - An evaluation framework for LLMs and agents. It can be paired with Langfuse and Phoenix to build an evaluation pipeline. <sub>Updated 2026-12-27 · ★ 20.5k · Apache-2.0</sub>
-- [PyRIT](https://github.com/microsoft/PyRIT) - Microsoft's open-source framework for identifying generative AI risks through red teaming. <sub>Updated 2026-12-29 · ★ 5.5k · MIT</sub>
-- [garak](https://github.com/NVIDIA/garak) - NVIDIA's LLM vulnerability scanner, with probes for prompt injection, data leakage, and hallucination. <sub>Updated 2026-12-22 · ★ 13.7k · Apache-2.0</sub>
+- [Promptfoo](https://github.com/promptfoo/promptfoo) - An evaluation tool covering tests, red teaming, and CI/CD for prompts, agents, and RAG. <sub>Updated 2026-12-30 · ★ 29.0k · MIT</sub>
+- [DeepEval](https://github.com/confident-ai/deepeval) - An evaluation framework for LLMs and agents. It can be paired with Langfuse and Phoenix to build an evaluation pipeline. <sub>Updated 2026-12-29 · ★ 20.5k · Apache-2.0</sub>
+- [PyRIT](https://github.com/microsoft/PyRIT) - Microsoft's open-source framework for identifying generative AI risks through red teaming. <sub>Updated 2026-12-30 · ★ 5.5k · MIT</sub>
+- [garak](https://github.com/NVIDIA/garak) - NVIDIA's LLM vulnerability scanner, with probes for prompt injection, data leakage, and hallucination. <sub>Updated 2026-12-29 · ★ 13.8k · Apache-2.0</sub>
 - [AI Agent Evals](https://github.com/microsoft/ai-agent-evals) - Runs agent evaluations as a GitHub Action, showing how evaluation can run in CI. <sub>Updated 2026-05-20 · ★ <1k · MIT</sub>
 
 ### Observability and tracing
 
-- [Langfuse](https://github.com/langfuse/langfuse) - A platform for tracing, evaluation, prompt management, and datasets for LLMs and agents. <sub>Updated 2026-12-29 · ★ 39.2k · NOASSERTION</sub>
-- [Arize Phoenix](https://github.com/Arize-ai/phoenix) - An observability and evaluation tool for AI applications and agents. <sub>Updated 2026-12-29 · ★ 12.9k · NOASSERTION</sub>
-- [Opik](https://github.com/comet-ml/opik) - Debugs, evaluates, and monitors LLM applications, RAG systems, and agentic workflows with tracing and automated evaluations. <sub>Updated 2026-12-29 · ★ 23.7k · Apache-2.0</sub>
+- [Langfuse](https://github.com/langfuse/langfuse) - A platform for tracing, evaluation, prompt management, and datasets for LLMs and agents. <sub>Updated 2026-12-30 · ★ 39.2k · NOASSERTION</sub>
+- [Arize Phoenix](https://github.com/Arize-ai/phoenix) - An observability and evaluation tool for AI applications and agents. <sub>Updated 2026-12-30 · ★ 12.9k · NOASSERTION</sub>
+- [Opik](https://github.com/comet-ml/opik) - Debugs, evaluates, and monitors LLM applications, RAG systems, and agentic workflows with tracing and automated evaluations. <sub>Updated 2026-12-30 · ★ 23.7k · Apache-2.0</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
 
@@ -450,19 +450,19 @@ Skills, MCP, Agent Framework, samples, and development tools across the Microsof
 ### Skills and MCP extensions
 
 - [Azure Skills](https://github.com/microsoft/azure-skills) - A comprehensive entry point for Azure Skills, Azure MCP, and Foundry MCP. <sub>Updated 2026-12-28 · ★ 1.7k · MIT</sub>
-- [Microsoft Skills](https://github.com/microsoft/skills) - A modular collection of agent skills for Microsoft Foundry and Azure development. <sub>Updated 2026-12-28 · ★ 3.4k · MIT</sub>
-- [GitHub Awesome Copilot](https://github.com/github/awesome-copilot) - GitHub's official resource hub for Copilot agents, instructions, skills, hooks, and plugins. <sub>Updated 2026-12-29 · ★ 42.5k · MIT</sub>
+- [Microsoft Skills](https://github.com/microsoft/skills) - A modular collection of agent skills for Microsoft Foundry and Azure development. <sub>Updated 2026-12-29 · ★ 3.4k · MIT</sub>
+- [GitHub Awesome Copilot](https://github.com/github/awesome-copilot) - GitHub's official resource hub for Copilot agents, instructions, skills, hooks, and plugins. <sub>Updated 2026-12-30 · ★ 42.6k · MIT</sub>
 - [Skills and MCPs](https://github.com/msftse-org/skills-and-mcps) - MAF Python SDK, Foundry Agents, and MCP practice examples. <sub>Updated 2026-03-11 · ★ <1k</sub>
 
 ### Agent SDKs and frameworks
 
-- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - The development entry point and examples for Microsoft Agent Framework. <sub>Updated 2026-12-28 · ★ <1k · MIT</sub>
+- [Microsoft Agent Framework](https://github.com/microsoft/agent-framework) - The development entry point and examples for Microsoft Agent Framework. <sub>Updated 2026-12-30 · ★ <1k · MIT</sub>
 - [Semantic Kernel](https://github.com/microsoft/semantic-kernel) - Microsoft's SDK for models, plugins, and agent orchestration. <sub>Updated 2026-12-25 · ★ 28.9k · MIT</sub>
-- [GitHub Copilot SDK](https://github.com/github/copilot-sdk) - An SDK for integrating GitHub Copilot capabilities into applications and automation workflows. <sub>Updated 2026-12-29 · ★ 10.8k · MIT</sub>
+- [GitHub Copilot SDK](https://github.com/github/copilot-sdk) - An SDK for integrating GitHub Copilot capabilities into applications and automation workflows. <sub>Updated 2026-12-30 · ★ 10.8k · MIT</sub>
 
 ### Foundry and Azure samples
 
-- [Foundry Samples](https://github.com/microsoft-foundry/foundry-samples) - Microsoft Foundry's main samples repository, covering multi-language and infrastructure samples. <sub>Updated 2026-12-29 · ★ <1k · MIT</sub>
+- [Foundry Samples](https://github.com/microsoft-foundry/foundry-samples) - Microsoft Foundry's main samples repository, covering multi-language and infrastructure samples. <sub>Updated 2026-12-30 · ★ <1k · MIT</sub>
 - [Azure AI Foundry Agents Samples](https://github.com/Azure-Samples/ai-foundry-agents-samples) - The official sample collection for Foundry Agents. <sub>Updated 2026-02-03 · ★ <1k · MIT</sub>
 - [Python OpenAI Demos](https://github.com/Azure-Samples/python-openai-demos) - Python examples for OpenAI, RAG, vector search, and hybrid search. <sub>Updated 2026-12-03 · ★ <1k · MIT</sub>
 - [Agent Playground](https://github.com/Azure-Samples/agent-playground) - A playground for planning, orchestration, memory, error recovery, and agent communication. <sub>Updated 2026-04-21 · ★ <1k · MIT</sub>
@@ -477,9 +477,9 @@ Projects designed for one-person companies, AI virtual employees, role division,
 
 ### Virtual teams and role systems
 
-- [Agency Agents](https://github.com/msitarzewski/agency-agents) - A library of specialist roles, each defined by its responsibilities, communication style, and deliverables. <sub>Updated 2026-12-28 · ★ 178.8k · MIT</sub>
-- [AGI-Super-Team](https://github.com/aAAaqwq/AGI-Super-Team) - A multi-role, cross-client AI virtual team solution. <sub>Updated 2026-12-29 · ★ <1k · MIT</sub>
-- [Kompany](https://github.com/Fei2-Labs/Kompany) - C-suite roles, task classification, and direction for multi-agent collaboration. <sub>Updated 2026-12-28 · ★ <1k · AGPL-3.0</sub>
+- [Agency Agents](https://github.com/msitarzewski/agency-agents) - A library of specialist roles, each defined by its responsibilities, communication style, and deliverables. <sub>Updated 2026-12-29 · ★ 179.0k · MIT</sub>
+- [AGI-Super-Team](https://github.com/aAAaqwq/AGI-Super-Team) - A multi-role, cross-client AI virtual team solution. <sub>Updated 2026-12-30 · ★ <1k · MIT</sub>
+- [Kompany](https://github.com/Fei2-Labs/Kompany) - C-suite roles, task classification, and direction for multi-agent collaboration. <sub>Updated 2026-12-29 · ★ <1k · AGPL-3.0</sub>
 - [OPB-Skills](https://github.com/chendongqi/OPB-Skills) - Virtual team skills covering product, R&D, design, marketing, and operations. <sub>Updated 2026-02-11 · ★ <1k</sub>
 - [ChatDev](https://github.com/OpenBMB/ChatDev) - Collaborative software development simulated by agents with different roles. <sub>Updated 2026-11-06 · ★ 35.0k · Apache-2.0</sub>
 
@@ -489,7 +489,7 @@ Projects designed for one-person companies, AI virtual employees, role division,
 
 ### OPC collections
 
-- [Awesome Solo AI](https://github.com/yerdaulet-damir/awesome-solo-ai) - AI tools and business pipelines for independent developers and solopreneurs. <sub>Updated 2026-12-14 · ★ <1k · MIT</sub>
+- [Awesome Solo AI](https://github.com/yerdaulet-damir/awesome-solo-ai) - AI tools and business pipelines for independent developers and solopreneurs. <sub>Updated 2026-12-29 · ★ <1k · MIT</sub>
 
 <p align="right"><a href="#readme-top">Back to top ↑</a></p>
 
@@ -499,15 +499,15 @@ Materials and tutorials for building a general understanding, learning paths, an
 
 ### Courses and tutorials
 
-- [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - A 12-lesson introductory course on AI agents from Microsoft. <sub>Updated 2026-12-19 · ★ 84.3k · MIT</sub>
-- [Datawhale Self-LLM](https://github.com/datawhalechina/self-llm) - Chinese-language materials on deploying, using, and practicing large language models. <sub>Updated 2026-11-17 · ★ 33.0k · Apache-2.0</sub>
-- [LLM Course](https://github.com/mlabonne/llm-course) - A course that teaches LLMs through a roadmap and Colab notebooks. <sub>Updated 2026-02-05 · ★ 86.0k · Apache-2.0</sub>
+- [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - A 12-lesson introductory course on AI agents from Microsoft. <sub>Updated 2026-12-19 · ★ 84.4k · MIT</sub>
+- [Datawhale Self-LLM](https://github.com/datawhalechina/self-llm) - Chinese-language materials on deploying, using, and practicing large language models. <sub>Updated 2026-11-17 · ★ 33.1k · Apache-2.0</sub>
+- [LLM Course](https://github.com/mlabonne/llm-course) - A course that teaches LLMs through a roadmap and Colab notebooks. <sub>Updated 2026-02-05 · ★ 86.1k · Apache-2.0</sub>
 - [Hugging Face Diffusion Models Course](https://github.com/huggingface/diffusion-models-class) - Hugging Face's online course materials on diffusion models. <sub>Updated 2026-11-17 · ★ 4.4k · Apache-2.0</sub>
 - [Hands-on LLM App Development (llm-universe)](https://github.com/datawhalechina/llm-universe) - A beginner-friendly tutorial on building LLM applications. <sub>Updated 2026-11-25 · ★ 14.4k</sub>
 - [Happy-LLM](https://github.com/datawhalechina/happy-llm) - A Chinese-language tutorial covering large language models, from principles to training pipelines. <sub>Updated 2026-12-28 · ★ 35.5k · NOASSERTION</sub>
 - [OpenAI Cookbook](https://github.com/openai/openai-cookbook) - Examples and practical guides for using the OpenAI API. <sub>Updated 2026-12-29 · ★ 78.8k · MIT</sub>
 - [Learn Claude Code](https://github.com/shareAI-lab/learn-claude-code) - A tutorial project that explains coding agent architecture and tool calling through step-by-step implementation. <sub>Updated 2026-11-15 · ★ 82.2k · MIT</sub>
-- [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) - Microsoft's official, systematic introductory course on generative AI. <sub>Updated 2026-12-24 · ★ 126.2k · MIT</sub>
+- [Generative AI for Beginners](https://github.com/microsoft/generative-ai-for-beginners) - Microsoft's official, systematic introductory course on generative AI. <sub>Updated 2026-12-24 · ★ 126.3k · MIT</sub>
 - [OpenAI Workshop](https://github.com/microsoft/OpenAIWorkshop) - A still-maintained OpenAI and Azure AI workshop that works well as a follow-up to introductory courses. <sub>Updated 2026-12-12 · ★ <1k · MIT</sub>
 
 ### Reference collections
@@ -527,31 +527,31 @@ Navigational repositories for discovering AI applications, agents, skills, MCP, 
 
 ### Awesome lists
 
-- [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - Runnable AI agents, agent skills, RAG projects, and LLM applications. <sub>Updated 2026-12-28 · ★ 149.9k · Apache-2.0</sub>
+- [Awesome LLM Apps](https://github.com/Shubhamsaboo/awesome-llm-apps) - Runnable AI agents, agent skills, RAG projects, and LLM applications. <sub>Updated 2026-12-30 · ★ 150.0k · Apache-2.0</sub>
 - [Awesome AI Agents](https://github.com/e2b-dev/awesome-ai-agents) - A starting point for discovering AI agent projects, frameworks, and apps. <sub>Updated 2026-12-05 · ★ 31.5k · NOASSERTION</sub>
-- [Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills) - A curated directory of Claude Skills and related resources. <sub>Updated 2026-09-18 · ★ 82.4k</sub>
+- [Awesome Claude Skills](https://github.com/ComposioHQ/awesome-claude-skills) - A curated directory of Claude Skills and related resources. <sub>Updated 2026-09-18 · ★ 82.5k</sub>
 - [Awesome Agent Skills](https://github.com/VoltAgent/awesome-agent-skills) - A starting point for discovering skills across agent clients. <sub>Updated 2026-12-27 · ★ 38.7k · MIT</sub>
 - [Awesome Skills](https://github.com/vivy-yi/awesome-skills) - An aggregated list of cross-domain agent skills. <sub>Updated 2026-06-07 · ★ <1k · MIT</sub>
-- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - A discovery directory of MCP servers. <sub>Updated 2026-12-23 · ★ 99.7k · MIT</sub>
-- [Awesome RAG](https://github.com/brandonhimpfen/awesome-rag) - A starting point for RAG frameworks, vector databases, and retrieval tools. <sub>Updated 2026-12-29 · ★ <1k</sub>
-- [Awesome Solo AI](https://github.com/yerdaulet-damir/awesome-solo-ai) - AI tools and business pipelines for independent developers and solopreneurs. <sub>Updated 2026-12-14 · ★ <1k · MIT</sub>
+- [Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers) - A discovery directory of MCP servers. <sub>Updated 2026-12-29 · ★ 99.7k · MIT</sub>
+- [Awesome RAG](https://github.com/brandonhimpfen/awesome-rag) - A starting point for RAG frameworks, vector databases, and retrieval tools. <sub>Updated 2026-12-30 · ★ <1k</sub>
+- [Awesome Solo AI](https://github.com/yerdaulet-damir/awesome-solo-ai) - AI tools and business pipelines for independent developers and solopreneurs. <sub>Updated 2026-12-29 · ★ <1k · MIT</sub>
 - [Awesome Generative AI](https://github.com/steven2358/awesome-generative-ai) - A collection of generative AI projects, tools, and learning resources. <sub>Updated 2026-12-19 · ★ 12.9k · CC0-1.0</sub>
 - [Awesome Generative AI Guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) - A generative AI guide organized by use, build, understanding, and learning path. <sub>Updated 2026-12-20 · ★ 30.8k · MIT</sub>
 - [Awesome Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence) - AI courses, books, lectures, papers, and tools. <sub>Updated 2026-08-15 · ★ 17.0k · MIT</sub>
 - [Awesome LLM Papers](https://github.com/guyulongcs/Awesome-LLM-papers) - An index of LLM papers and topic-focused readings. <sub>Updated 2026-12-25 · ★ <1k</sub>
 - [Awesome ChatGPT Prompts](https://github.com/f/prompts.chat) - Prompt examples and basic references. <sub>Updated 2026-12-29 · ★ 181.8k · NOASSERTION</sub>
 - [Awesome ChatGPT Prompts Zh](https://github.com/PlexPt/awesome-chatgpt-prompts-zh) - A collection of Chinese prompt examples. <sub>Missing</sub>
-- [GitHub Awesome Copilot](https://github.com/github/awesome-copilot) - GitHub's official resource hub for Copilot agents, instructions, skills, hooks, and plugins. <sub>Updated 2026-12-29 · ★ 42.5k · MIT</sub>
+- [GitHub Awesome Copilot](https://github.com/github/awesome-copilot) - GitHub's official resource hub for Copilot agents, instructions, skills, hooks, and plugins. <sub>Updated 2026-12-30 · ★ 42.6k · MIT</sub>
 
 ### Course collections
 
 Learning resources labeled `Course`, including full courses, lesson-by-lesson tutorials, learning paths, and hands-on practice for beginners. Some also appear in other categories by topic.
 
-- [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - A 12-lesson introductory course on AI agents from Microsoft. <sub>Updated 2026-12-19 · ★ 84.3k · MIT</sub>
+- [AI Agents for Beginners](https://github.com/microsoft/ai-agents-for-beginners) - A 12-lesson introductory course on AI agents from Microsoft. <sub>Updated 2026-12-19 · ★ 84.4k · MIT</sub>
 - [MCP for Beginners](https://github.com/microsoft/mcp-for-beginners) - A cross-language introductory course on the Model Context Protocol. <sub>Updated 2026-12-24 · ★ 18.0k · MIT</sub>
-- [LLM Course](https://github.com/mlabonne/llm-course) - A course that teaches LLMs through a roadmap and Colab notebooks. <sub>Updated 2026-02-05 · ★ 86.0k · Apache-2.0</sub>
+- [LLM Course](https://github.com/mlabonne/llm-course) - A course that teaches LLMs through a roadmap and Colab notebooks. <sub>Updated 2026-02-05 · ★ 86.1k · Apache-2.0</sub>
 - [Hugging Face Diffusion Models Course](https://github.com/huggingface/diffusion-models-class) - Hugging Face's online course materials on diffusion models. <sub>Updated 2026-11-17 · ★ 4.4k · Apache-2.0</sub>
-- [Datawhale Self-LLM](https://github.com/datawhalechina/self-llm) - Chinese-language course materials on deploying, using, and practicing large language models. <sub>Updated 2026-11-17 · ★ 33.0k · Apache-2.0</sub>
+- [Datawhale Self-LLM](https://github.com/datawhalechina/self-llm) - Chinese-language course materials on deploying, using, and practicing large language models. <sub>Updated 2026-11-17 · ★ 33.1k · Apache-2.0</sub>
 - [Hands-on LLM App Development (llm-universe)](https://github.com/datawhalechina/llm-universe) - A beginner-friendly tutorial on building LLM applications. <sub>Updated 2026-11-25 · ★ 14.4k</sub>
 - [Happy-LLM](https://github.com/datawhalechina/happy-llm) - A Chinese-language tutorial covering large language models, from principles to training pipelines. <sub>Updated 2026-12-28 · ★ 35.5k · NOASSERTION</sub>
 
